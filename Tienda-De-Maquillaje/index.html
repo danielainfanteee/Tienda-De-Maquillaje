@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DANISKA MAKEUP</title>
+  <meta property="og:title" content="Daniska Makeup <3" />
+  <meta property="og:description" content="Daniska Makeup >UCLA-DCyT<" />
+  <meta property="og:image" content="https://Proyectico(Beiker y Yeremy).vercel.app/resource/logo.png" />
+  <meta property="og:url" content="https://Proyectico(Beiker y Yeremy)-v01.vercel.app" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./resources/daniska.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v251103-1750" />
+</head>
+
+<body>
+  <div id="mainForm">
+    <h1 class="titulo">DANISKA MAKEUP</h1>
+
+    <section id="agenda">
+      <button id="agenda_btAgregarMaquillaje" class="botonPrincipal">Agregar Maquillaje</button>
+    </section>
+
+   <section id="agenda_salida" class="salida">
+  <h3>MAQUILLAJES REGISTRADOS</h3>
+  <div class="tablaContenedor">
+    <table>
+      <thead>
+        <tr>
+          <th>Marca</th>
+          <th>Producto</th>
+          <th>Código</th>
+          <th>Precio</th>
+        </tr>
+      </thead>
+      <tbody id="agenda_divMaquillajesRegistrados"></tbody>
+    </table>
+  </div>
+</section>
+
+  </div>
+
+  <script type="module">
+    import Cl_index from "./dist/Cl_index.js";
+    new Cl_index();
+  </script>
+</body>
+</html>
